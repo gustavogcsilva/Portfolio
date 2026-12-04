@@ -19,7 +19,7 @@ export const PROFILE_DATA = {
   stats: [
     { value: 'ADS', label: 'Ensino Superior Completo', detail: 'Análise e Desenv. de Sistemas' },
     { value: '21+', label: 'Tecnologias Dominadas', detail: 'Full Stack, Dados & DevOps' },
-    { value: '6+', label: 'Sistemas & Projetos', detail: 'Web Apps, IA, Produtividade & Saúde' },
+    { value: '7+', label: 'Sistemas & Projetos', detail: 'Web Apps, IA, Produtividade & Saúde' },
     { value: '100%', label: 'Foco em Resolução', detail: 'Código limpo & entrega real' },
   ],
   aboutParagraphs: [
@@ -248,6 +248,32 @@ export const TECH_CATEGORIES = [
 ];
 
 export const PROJECTS_DATA = [
+  {
+    id: 'respira-pwa',
+    title: 'Respira • Saúde Mental PWA',
+    subtitle: 'Alívio Imediato da Ansiedade, Respiração Guiada & UX/UI Acolhedor',
+    category: 'Saúde & IA',
+    status: 'Em Produção',
+    statusType: 'production',
+    featured: true,
+    image: 'static/imagem-respira.png',
+    liveUrl: 'https://anti-panic-91i6-iml1gx0ai-gustavogcsilvas-projects.vercel.app/login',
+    repoUrl: 'https://github.com/gustavogcsilva/Anti-Panic',
+    domainDisplay: 'anti-panic.vercel.app',
+    description:
+      'Respira é um aplicativo mobile focado em saúde mental e alívio imediato da ansiedade, combinando exercícios guiados de respiração com uma interface minimalista e acolhedora.',
+    technologies: ['React', 'TypeScript', 'PWA', 'UX/UI Design', 'IA Generativa', 'Áudio Offline'],
+    star: {
+      situacao:
+        'O projeto Respira nasceu com o objetivo de oferecer uma pausa consciente na rotina acelerada, atendendo pessoas que precisam de apoio rápido e acessível em momentos de pico de ansiedade ou estresse.',
+      tarefa:
+        'Criar um aplicativo mobile PWA com foco em saúde mental que reduzisse a carga cognitiva ao máximo, guiando o usuário em técnicas de respiração, relaxamento sonoro e acolhimento em poucos cliques.',
+      acao:
+        'Desenvolvi a identidade visual e a experiência do usuário (UX/UI) priorizando a redução da carga cognitiva: cores suaves, microinterações fluidas e navegação intuitiva que guiam o usuário em técnicas de respiração e mindfulness em poucos cliques. Implementei em React, TypeScript e PWA o botão de ação imediata "Preciso de Calma", música relaxante com suporte offline, feedback tátil de vibração calma, modo Dia/Noite e conversa acolhedora com a assistente Nina.',
+      resultado:
+        'Aplicativo publicado em produção na Vercel, oferecendo uma experiência acolhedora, leve e responsiva para alívio imediato da ansiedade diretamente pelo navegador ou instalado como PWA no celular.',
+    },
+  },
   {
     id: 'bv-tasks',
     title: 'BVS Tasks • Executive Planner',

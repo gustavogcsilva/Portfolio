@@ -30,12 +30,13 @@ Olá! Sou o **Gustavo Geraldo**, Desenvolvedor Full Stack apaixonado por tecnolo
 
 ## 📂 Projetos em Destaque
 
-1. **BVS Tasks (Executive Planner)** *(Em Produção)* — Plataforma PWA Full Stack (TypeScript, React, Node.js, PostgreSQL) de planejamento executivo e estudos, com assistente de IA Vitorino, importação em lote de planilhas (Excel/CSV), relatórios em PDF e sincronização com Apple Calendar (.ics / webcal). [bv-tasks.onrender.com](https://bv-tasks.onrender.com/)
-2. **Meu Cuidado Diário** *(Em Finalização)* — Projeto em fase de término: assistente de saúde familiar PWA offline-first (React 18, TypeScript, FastAPI, Python, IndexedDB) com scanner multimodal de caixas por foto, relatórios de bula com IA, gestão familiar e geolocalização de farmácias de plantão.
-3. **Mia Intelligence** *(Em Produção)* — Diário emocional interativo com IA Generativa (Gemini API) para recomendação personalizada de livros e músicas e prevenção de risco (CVV 188).
-4. **Gerencie DinDin** *(Em Produção)* — Sistema de gestão financeira pessoal (regra 50/30/20) com exportação automatizada de relatórios fechados em PDF.
-5. **Route Dump** *(Em Produção)* — Ferramenta de extração automatizada e mapeamento geográfico de rotas de transporte público (PDF Moovit → TXT estruturado).
-6. **Gerenciador de WhatsApp Bot** *(Em Produção)* — Bot em Node.js & Express com Máquina de Estados Finitos (FSM) para qualificação automatizada de leads.
+1. **Respira (Saúde Mental PWA)** *(Em Produção)* — Aplicativo mobile focado em saúde mental e alívio imediato da ansiedade, combinando exercícios guiados de respiração, música relaxante offline, assistente Nina e UX/UI minimalista voltado à redução da carga cognitiva. [Acessar Respira](https://anti-panic-91i6-iml1gx0ai-gustavogcsilvas-projects.vercel.app/login)
+2. **BVS Tasks (Executive Planner)** *(Em Produção)* — Plataforma PWA Full Stack (TypeScript, React, Node.js, PostgreSQL) de planejamento executivo e estudos, com assistente de IA Vitorino, importação em lote de planilhas (Excel/CSV), relatórios em PDF e sincronização com Apple Calendar (.ics / webcal). [bv-tasks.onrender.com](https://bv-tasks.onrender.com/)
+3. **Meu Cuidado Diário** *(Em Finalização)* — Projeto em fase de término: assistente de saúde familiar PWA offline-first (React 18, TypeScript, FastAPI, Python, IndexedDB) com scanner multimodal de caixas por foto, relatórios de bula com IA, gestão familiar e geolocalização de farmácias de plantão.
+4. **Mia Intelligence** *(Em Produção)* — Diário emocional interativo com IA Generativa (Gemini API) para recomendação personalizada de livros e músicas e prevenção de risco (CVV 188).
+5. **Gerencie DinDin** *(Em Produção)* — Sistema de gestão financeira pessoal (regra 50/30/20) com exportação automatizada de relatórios fechados em PDF.
+6. **Route Dump** *(Em Produção)* — Ferramenta de extração automatizada e mapeamento geográfico de rotas de transporte público (PDF Moovit → TXT estruturado).
+7. **Gerenciador de WhatsApp Bot** *(Em Produção)* — Bot em Node.js & Express com Máquina de Estados Finitos (FSM) para qualificação automatizada de leads.
 
 ---
 
