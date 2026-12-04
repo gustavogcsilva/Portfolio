@@ -626,6 +626,22 @@ function StaticPortfolioApp() {
                       <h3 className="project-title">${project.title}</h3>
                       <p className="project-subtitle">${project.subtitle}</p>
                       <p className="project-description">${project.description}</p>
+                      ${project.features &&
+                      project.features.length > 0 &&
+                      html`
+                        <div className="project-features-box">
+                          <span className="project-features-heading">Principais funcionalidades</span>
+                          <ul className="project-features-list">
+                            ${project.features.map(
+                              (feat) => html`
+                                <li key=${feat.title}>
+                                  <strong>${feat.title}:</strong> ${feat.detail}
+                                </li>
+                              `
+                            )}
+                          </ul>
+                        </div>
+                      `}
                       <div className="project-tech-pills">
                         ${project.technologies.map((t) => html`<span key=${t} className="project-tech-pill">${t}</span>`)}
                       </div>

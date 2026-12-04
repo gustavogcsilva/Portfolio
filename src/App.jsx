@@ -765,6 +765,19 @@ export default function App() {
                     <p className="project-subtitle">{project.subtitle}</p>
                     <p className="project-description">{project.description}</p>
 
+                    {project.features && project.features.length > 0 && (
+                      <div className="project-features-box">
+                        <span className="project-features-heading">Principais funcionalidades</span>
+                        <ul className="project-features-list">
+                          {project.features.map((feat) => (
+                            <li key={feat.title}>
+                              <strong>{feat.title}:</strong> {feat.detail}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+
                     {/* Stack Pills */}
                     <div className="project-tech-pills">
                       {project.technologies.map((tech) => (

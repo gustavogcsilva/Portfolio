@@ -250,8 +250,8 @@ export const TECH_CATEGORIES = [
 export const PROJECTS_DATA = [
   {
     id: 'respira-pwa',
-    title: 'Respira • Saúde Mental PWA',
-    subtitle: 'Alívio Imediato da Ansiedade, Respiração Guiada & UX/UI Acolhedor',
+    title: 'Respira • Saúde Mental',
+    subtitle: 'Aplicação Web Responsiva Mobile-First para Controle da Ansiedade',
     category: 'Saúde & IA',
     status: 'Em Produção',
     statusType: 'production',
@@ -261,17 +261,33 @@ export const PROJECTS_DATA = [
     repoUrl: 'https://github.com/gustavogcsilva/Anti-Panic',
     domainDisplay: 'anti-panic.vercel.app',
     description:
-      'Respira é um aplicativo mobile focado em saúde mental e alívio imediato da ansiedade, combinando exercícios guiados de respiração com uma interface minimalista e acolhedora.',
-    technologies: ['React', 'TypeScript', 'PWA', 'UX/UI Design', 'IA Generativa', 'Áudio Offline'],
+      'O Respira é uma aplicação web responsiva desenvolvida com abordagem mobile-first para oferecer pausas conscientes e suporte imediato no controle da ansiedade no dia a dia. Por funcionar direto no navegador com adaptação fluida a diferentes telas, prioriza o acesso rápido no celular sem exigir download em lojas de aplicativos, unindo interface acolhedora, baixa carga cognitiva e navegação simples em poucos toques.',
+    features: [
+      {
+        title: 'Respiração guiada com áudio',
+        detail:
+          'Exercícios visuais e cadenciados acompanhados de músicas e trilhas de relaxamento para desacelerar em momentos de tensão.',
+      },
+      {
+        title: 'Assistente virtual de acolhimento',
+        detail: 'Espaço interativo criado para oferecer escuta, orientação e suporte emocional imediato.',
+      },
+      {
+        title: 'Agenda de contatos de confiança (SOS)',
+        detail:
+          'Cadastro rápido de pessoas próximas para acionamento direto em situações de crise, com atalhos para ligação telefônica, SMS ou WhatsApp.',
+      },
+    ],
+    technologies: ['React', 'TypeScript', 'Mobile-First', 'UX/UI Design', 'IA Generativa', 'Áudio Web'],
     star: {
       situacao:
-        'O projeto Respira nasceu com o objetivo de oferecer uma pausa consciente na rotina acelerada, atendendo pessoas que precisam de apoio rápido e acessível em momentos de pico de ansiedade ou estresse.',
+        'Pessoas em momentos de ansiedade ou crise emocional precisam de apoio rápido direto no celular, sem a fricção de baixar aplicativos em lojas ou navegar por interfaces complexas e sobrecarregadas.',
       tarefa:
-        'Criar um aplicativo mobile PWA com foco em saúde mental que reduzisse a carga cognitiva ao máximo, guiando o usuário em técnicas de respiração, relaxamento sonoro e acolhimento em poucos cliques.',
+        'Desenvolver uma aplicação web responsiva com abordagem mobile-first que oferecesse pausas conscientes, alívio imediato e acesso em poucos toques a recursos de acolhimento e rede de apoio.',
       acao:
-        'Desenvolvi a identidade visual e a experiência do usuário (UX/UI) priorizando a redução da carga cognitiva: cores suaves, microinterações fluidas e navegação intuitiva que guiam o usuário em técnicas de respiração e mindfulness em poucos cliques. Implementei em React, TypeScript e PWA o botão de ação imediata "Preciso de Calma", música relaxante com suporte offline, feedback tátil de vibração calma, modo Dia/Noite e conversa acolhedora com a assistente Nina.',
+        'Projetei a interface acolhedora priorizando baixa carga cognitiva e adaptação fluida entre telas. Implementei exercícios de respiração guiada com áudio e trilhas de relaxamento, assistente virtual de acolhimento para escuta e orientação emocional imediata, e agenda de contatos de confiança (SOS) com atalhos diretos para ligação telefônica, SMS e WhatsApp.',
       resultado:
-        'Aplicativo publicado em produção na Vercel, oferecendo uma experiência acolhedora, leve e responsiva para alívio imediato da ansiedade diretamente pelo navegador ou instalado como PWA no celular.',
+        'Aplicação web em produção na Vercel pronta para uso instantâneo no navegador, entregando navegação simples em poucos toques e suporte prático no controle diário da ansiedade.',
     },
   },
   {
