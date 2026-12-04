@@ -589,6 +589,29 @@ function StaticPortfolioApp() {
                               <a href=${project.liveUrl} target="_blank" rel="noopener noreferrer" className="browser-external-btn">↗</a>
                             </div>
                             <div className="project-image-container">
+                              ${project.status &&
+                              html`
+                                <span
+                                  className=${`project-status-badge ${
+                                    project.statusType === 'finalizing' ? 'status-finalizing' : 'status-production'
+                                  }`}
+                                >
+                                  ${project.statusType === 'finalizing'
+                                    ? html`
+                                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                                          <circle cx="12" cy="12" r="9" />
+                                          <polyline points="12 7 12 12 15.5 14" />
+                                        </svg>
+                                      `
+                                    : html`
+                                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                                          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                          <polyline points="22 4 12 14.01 9 11.01" />
+                                        </svg>
+                                      `}
+                                  <span>${project.status}</span>
+                                </span>
+                              `}
                               <img src=${project.image} alt=${project.title} className="project-screenshot" />
                             </div>
                           </div>

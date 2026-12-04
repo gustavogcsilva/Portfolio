@@ -19,7 +19,7 @@ export const PROFILE_DATA = {
   stats: [
     { value: 'ADS', label: 'Ensino Superior Completo', detail: 'Análise e Desenv. de Sistemas' },
     { value: '21+', label: 'Tecnologias Dominadas', detail: 'Full Stack, Dados & DevOps' },
-    { value: '7+', label: 'Sistemas em Produção', detail: 'Web Apps, IA, Produtividade & Saúde' },
+    { value: '6+', label: 'Sistemas & Projetos', detail: 'Web Apps, IA, Produtividade & Saúde' },
     { value: '100%', label: 'Foco em Resolução', detail: 'Código limpo & entrega real' },
   ],
   aboutParagraphs: [
@@ -253,6 +253,8 @@ export const PROJECTS_DATA = [
     title: 'BVS Tasks • Executive Planner',
     subtitle: 'Planejamento Executivo, PWA Multi-dispositivo & Assistente Vitorino (IA)',
     category: 'Produtividade & IA',
+    status: 'Em Produção',
+    statusType: 'production',
     featured: true,
     image: 'static/imagem-bvtasks.png',
     liveUrl: 'https://bv-tasks.onrender.com/',
@@ -277,13 +279,15 @@ export const PROJECTS_DATA = [
     title: 'Meu Cuidado Diário',
     subtitle: 'Assistente Inteligente de Saúde Familiar & Gestão de Medicamentos',
     category: 'Saúde & IA',
+    status: 'Em Finalização',
+    statusType: 'finalizing',
     featured: true,
     image: 'static/imagem-meu-cuidado-diario.png',
     liveUrl: 'https://github.com/gustavogcsilva/Meu-Cuidado-Di-rio',
     repoUrl: 'https://github.com/gustavogcsilva/Meu-Cuidado-Di-rio',
     domainDisplay: 'github.com/gustavogcsilva/Meu-Cuidado-Di-rio',
     description:
-      'Aplicação PWA offline-first desenvolvida para transformar e simplificar o cuidado medicamentoso de toda a família. Conta com scanner multimodal de caixas por foto (zero digitação) para entrada e baixa de estoque em 1 clique, alertas preditivos de desabastecimento, gerador de mini-relatórios de bula com IA para detecção de interações cruzadas, perfis familiares compartilhados e busca geolocalizada (GPS) de farmácias de plantão em raio de 3 km via OpenStreetMap.',
+      'Projeto em fase de término — Aplicação PWA offline-first desenvolvida para transformar e simplificar o cuidado medicamentoso de toda a família. Conta com scanner multimodal de caixas por foto (zero digitação) para entrada e baixa de estoque em 1 clique, alertas preditivos de desabastecimento, gerador de mini-relatórios de bula com IA para detecção de interações cruzadas, perfis familiares compartilhados e busca geolocalizada (GPS) de farmácias de plantão em raio de 3 km via OpenStreetMap.',
     technologies: ['React', 'TypeScript', 'FastAPI', 'Python', 'IndexedDB', 'PWA'],
     star: {
       situacao:
@@ -293,7 +297,7 @@ export const PROJECTS_DATA = [
       acao:
         'Criei o frontend em React 18, TypeScript, Tailwind CSS e Dexie/IndexedDB para operação offline-first, integrado a um backend FastAPI com APScheduler. Desenvolvi o scanner multimodal de caixas por foto para cadastro instantâneo de comprimidos, módulo de IA para geração de mini-relatórios pós-cadastro com cruzamento de interações, avisos de reavaliação médica aos 90 dias e busca por GPS de farmácias próximas via Overpass API.',
       resultado:
-        'Sistema funcional com layout split-view responsivo (Doses/Estoque + Calendário Unificado) e motor de automação de alertas que elimina o risco de interrupção de tratamentos essenciais.',
+        'Sistema em fase de término com layout split-view responsivo (Doses/Estoque + Calendário Unificado) e motor de automação de alertas em validação final para eliminar o risco de interrupção de tratamentos essenciais.',
     },
   },
   {
@@ -301,6 +305,8 @@ export const PROJECTS_DATA = [
     title: 'Mia Intelligence',
     subtitle: 'Diário Emocional Inteligente com IA Generativa',
     category: 'IA & Web App',
+    status: 'Em Produção',
+    statusType: 'production',
     featured: true,
     image: 'static/imagem-mia.png',
     liveUrl: 'https://miaproject.streamlit.app/',
@@ -321,34 +327,12 @@ export const PROJECTS_DATA = [
     },
   },
   {
-    id: 'movecritic',
-    title: 'Movecritic',
-    subtitle: 'Plataforma de Catálogo e Críticas de Filmes e Livros',
-    category: 'Full Stack Web',
-    featured: true,
-    image: 'static/imagem-movecritic.png',
-    liveUrl: 'https://movecritic.onrender.com/',
-    repoUrl: 'https://github.com/gustavogcsilva/movecritic',
-    domainDisplay: 'movecritic.onrender.com',
-    description:
-      'Plataforma interativa de crítica de filmes e livros que consome APIs externas em tempo real para listar, pesquisar e detalhar produções cinematográficas e literárias, permitindo registrar avaliações pessoais.',
-    technologies: ['Python', 'Flask', 'MySQL', 'HTML5', 'CSS3', 'JavaScript'],
-    star: {
-      situacao:
-        'Consumidores de filmes e livros muitas vezes não dispõem de um espaço único e intuitivo para pesquisar títulos em tempo real e registrar suas próprias críticas.',
-      tarefa:
-        'Criar uma aplicação web Full Stack para busca dinâmica de filmes e livros com persistência de avaliações e críticas dos usuários.',
-      acao:
-        'Desenvolvi com Python (Flask), MySQL, HTML5 e CSS3 uma plataforma responsiva integrada a APIs externas de mídia, estruturando rotas backend e interface de busca por título e gênero.',
-      resultado:
-        'Aplicação publicada em nuvem demonstrando domínio da integração entre front-end responsivo, consumo de APIs REST e banco de dados relacional MySQL.',
-    },
-  },
-  {
     id: 'gerencie-dindin',
     title: 'Gerencie DinDin',
     subtitle: 'Sistema de Gestão Financeira & Relatórios em PDF',
     category: 'Dados & Finanças',
+    status: 'Em Produção',
+    statusType: 'production',
     featured: true,
     image: 'static/imagem-financas.png',
     liveUrl: 'https://gerenciedindin.streamlit.app',
@@ -373,6 +357,8 @@ export const PROJECTS_DATA = [
     title: 'Route Dump',
     subtitle: 'Extração, Mapeamento e Conversão de Rotas de Transporte',
     category: 'Automação & Dados',
+    status: 'Em Produção',
+    statusType: 'production',
     featured: true,
     image: 'static/imagem-routedump.png',
     liveUrl: 'https://gcs-core.com',
@@ -397,6 +383,8 @@ export const PROJECTS_DATA = [
     title: 'Gerenciador de WhatsApp Bot',
     subtitle: 'Bot de Qualificação de Leads com Máquina de Estados (FSM)',
     category: 'Automação & Backend',
+    status: 'Em Produção',
+    statusType: 'production',
     featured: false,
     image: null,
     liveUrl: 'https://github.com/gustavogcsilva/Gerenciador-de-bot-para-o-whatsapp',

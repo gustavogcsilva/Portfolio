@@ -608,6 +608,46 @@ export default function App() {
                         </a>
                       </div>
                       <div className="project-image-container">
+                        {project.status && (
+                          <span
+                            className={`project-status-badge ${
+                              project.statusType === 'finalizing' ? 'status-finalizing' : 'status-production'
+                            }`}
+                          >
+                            {project.statusType === 'finalizing' ? (
+                              <svg
+                                viewBox="0 0 24 24"
+                                width="14"
+                                height="14"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="2.2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                aria-hidden="true"
+                              >
+                                <circle cx="12" cy="12" r="9" />
+                                <polyline points="12 7 12 12 15.5 14" />
+                              </svg>
+                            ) : (
+                              <svg
+                                viewBox="0 0 24 24"
+                                width="14"
+                                height="14"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="2.2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                aria-hidden="true"
+                              >
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                              </svg>
+                            )}
+                            <span>{project.status}</span>
+                          </span>
+                        )}
                         <img
                           src={project.image}
                           alt={`Preview do projeto ${project.title}`}
@@ -621,7 +661,9 @@ export default function App() {
                             rel="noopener noreferrer"
                             className="btn btn-primary-blue btn-sm"
                           >
-                            Acessar Aplicação Online ↗
+                            {project.statusType === 'finalizing'
+                              ? 'Ver Repositório no GitHub ↗'
+                              : 'Acessar Aplicação Online ↗'}
                           </a>
                           <button
                             type="button"
@@ -646,6 +688,46 @@ export default function App() {
                         </div>
                       </div>
                       <div className="bot-architecture-preview">
+                        {project.status && (
+                          <span
+                            className={`project-status-badge ${
+                              project.statusType === 'finalizing' ? 'status-finalizing' : 'status-production'
+                            }`}
+                          >
+                            {project.statusType === 'finalizing' ? (
+                              <svg
+                                viewBox="0 0 24 24"
+                                width="14"
+                                height="14"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="2.2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                aria-hidden="true"
+                              >
+                                <circle cx="12" cy="12" r="9" />
+                                <polyline points="12 7 12 12 15.5 14" />
+                              </svg>
+                            ) : (
+                              <svg
+                                viewBox="0 0 24 24"
+                                width="14"
+                                height="14"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="2.2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                aria-hidden="true"
+                              >
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                              </svg>
+                            )}
+                            <span>{project.status}</span>
+                          </span>
+                        )}
                         <div className="fsm-flow">
                           <span className="fsm-node">Webhook WhatsApp</span>
                           <span className="fsm-arrow">→</span>
@@ -948,6 +1030,46 @@ export default function App() {
 
             {activeStarProject.image && (
               <div className="modal-image-banner">
+                {activeStarProject.status && (
+                  <span
+                    className={`project-status-badge ${
+                      activeStarProject.statusType === 'finalizing' ? 'status-finalizing' : 'status-production'
+                    }`}
+                  >
+                    {activeStarProject.statusType === 'finalizing' ? (
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="14"
+                        height="14"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2.2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <circle cx="12" cy="12" r="9" />
+                        <polyline points="12 7 12 12 15.5 14" />
+                      </svg>
+                    ) : (
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="14"
+                        height="14"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2.2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                        <polyline points="22 4 12 14.01 9 11.01" />
+                      </svg>
+                    )}
+                    <span>{activeStarProject.status}</span>
+                  </span>
+                )}
                 <img src={activeStarProject.image} alt={activeStarProject.title} />
               </div>
             )}
